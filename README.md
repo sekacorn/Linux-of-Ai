@@ -13,7 +13,7 @@
   <a href="#the-mission">Mission</a> •
   <a href="#the-problem">The Problem</a> •
   <a href="#the-eight-projects">Projects</a> •
-  <a href="#ecosystem-screenshots">Screenshots</a> •
+  <a href="#ecosystem-at-a-glance">At a Glance</a> •
   <a href="#architecture">Architecture</a> •
   <a href="#principles">Principles</a> •
   <a href="#get-started">Get Started</a>
@@ -52,7 +52,9 @@ Every row states which checks the scanner re-ran itself and which claims stay
 operator-attested. The suite never runs a model. Restores are verified against
 deterministic offline fake profiles, not real vendor restores, and contract
 terms are always attested. See the
-[exit report documentation](https://github.com/sekacorn/AI-Infrastructure-Suite/blob/main/docs/exit-report.md).
+[exit report documentation](https://github.com/sekacorn/AI-Infrastructure-Suite/blob/main/docs/exit-report.md),
+or the [AI Infrastructure Suite card](00-ai-infrastructure-suite.png) for the
+vectors, the evidence grades and the score ladder on one page.
 
 ### What each phase delivered
 
@@ -117,48 +119,61 @@ Routing Plan, helping teams decide not only whether a model can be replaced, but
 which tasks can move safely, which need human review, and which should stay on
 the baseline model.
 
-## Ecosystem Screenshots
+## Ecosystem at a Glance
+
+One card per package, current as of December 4, 2026. The suite card shows the
+twelve lock-in vectors and the rubric-3 score ladder that `ai-suite exit-report`
+applies. Each package card shows its PyPI version, a capability profile, and how
+it compares with well-known alternatives. Those capability scores are a
+qualitative reading of published documentation, not a benchmark run, and none of
+the cards is a compliance certification. Select a card to open it at full size.
+
+### AI Infrastructure Suite
+
+<a href="00-ai-infrastructure-suite.png">
+  <img src="00-ai-infrastructure-suite.png" alt="AI Infrastructure Suite card, ai-infrastructure-suite v0.2.0b5: the 12 lock-in vectors scored by ai-suite exit-report, how evidence is graded under rubric 3 (verified can reach 0, attested never scores below 25, unverified scores 100), and the 0 to 100 score ladder" width="100%">
+</a>
 
 ### AgentForge
 
-<a href="01-agentforge.png">
-  <img src="01-agentforge.png" alt="AgentForge project screenshot" width="100%">
+<a href="01-agentforge_1.png">
+  <img src="01-agentforge_1.png" alt="AgentForge card, agentforge-oss v0.5.10: capability profile and a comparison with LangGraph, CrewAI and AutoGen on orchestration depth, policy-native governance, local and offline use, maturity and developer ease" width="100%">
 </a>
 
 ### PrivateAIStack
 
-<a href="02-privateaistack.png">
-  <img src="02-privateaistack.png" alt="PrivateAIStack project screenshot" width="100%">
+<a href="02-privateaistack_1.png">
+  <img src="02-privateaistack_1.png" alt="PrivateAIStack card, privateaistack v0.2.0b8: capability profile and a comparison with Open WebUI, AnythingLLM, LibreChat and Dify on built-in governance, built-in audit and observability, local-first design, maturity and developer ease" width="100%">
 </a>
 
 ### ModelSwapBench
 
-<a href="03-modelswapbench.png">
-  <img src="03-modelswapbench.png" alt="ModelSwapBench project screenshot" width="100%">
+<a href="03-modelswapbench_1.png">
+  <img src="03-modelswapbench_1.png" alt="ModelSwapBench card, modelswapbench v0.1.0b6: capability profile and a comparison with Promptfoo and DeepEval on replacement-decision framing, cost per success, local-first design, maturity and CI integration" width="100%">
 </a>
 
 ### OpenOntologyLite
 
-<a href="04-openontologylite.png">
-  <img src="04-openontologylite.png" alt="OpenOntologyLite project screenshot" width="100%">
+<a href="04-openontologylite_1.png">
+  <img src="04-openontologylite_1.png" alt="OpenOntologyLite card, openontologylite v0.2.0b3: capability profile and a comparison with Palantir Foundry Ontology, Protege and OWL, and LinkML on lightweight use, AI and RAG export, fit with an open governance stack, and maturity" width="100%">
 </a>
 
 ### AgentPolicyPack
 
-<a href="05-agentpolicypack.png">
-  <img src="05-agentpolicypack.png" alt="AgentPolicyPack project screenshot" width="100%">
+<a href="05-agentpolicypack_1.png">
+  <img src="05-agentpolicypack_1.png" alt="AgentPolicyPack card, agentpolicypack v0.2.0b1: capability profile and a comparison with Open Policy Agent, AWS Cedar, NeMo Guardrails and Guardrails AI on policy expressiveness, fail-closed defaults, agent-native design, maturity and developer ease" width="100%">
 </a>
 
 ### AIAuditLog
 
-<a href="06-aiauditlog.png">
-  <img src="06-aiauditlog.png" alt="AIAuditLog project screenshot" width="100%">
+<a href="06-aiauditlog_1.png">
+  <img src="06-aiauditlog_1.png" alt="AIAuditLog card, aiauditlog v0.2.0b4: capability profile and a comparison with Langfuse, LangSmith, Arize Phoenix and Helicone on tamper evidence, privacy by default, self-hosting, framework breadth and maturity" width="100%">
 </a>
 
 ### AIMeter OSS
 
-<a href="07-aimeter.png">
-  <img src="07-aimeter.png" alt="AIMeter OSS project screenshot" width="100%">
+<a href="07-aimeter_1.png">
+  <img src="07-aimeter_1.png" alt="AIMeter card, aimeter-oss v0.2.0b1: capability profile and a comparison with Helicone, Vantage, CloudZero and OpenMeter on cost-per-outcome focus, local inference estimation, multi-provider pricing, maturity and developer ease" width="100%">
 </a>
 
 ## What This Is Not
