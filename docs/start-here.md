@@ -6,6 +6,8 @@ This guide helps you choose a practical first project in the Linux of AI ecosyst
 
 Linux of AI is a free, open-source ecosystem for building portable, governed, measurable, and replaceable AI infrastructure so organizations are not locked into one AI vendor, model, or platform.
 
+For a one-page view of each package, see the cards under [Ecosystem at a Glance](../README.md#ecosystem-at-a-glance) in the README. The [AI Infrastructure Suite card](../00-ai-infrastructure-suite.png) summarizes the twelve lock-in vectors and how the exit report grades evidence.
+
 ## First recommended action
 
 Start with the [Linux of AI Quickstart Kit](quickstart-kit.md):
