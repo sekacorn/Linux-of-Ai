@@ -1,9 +1,4 @@
-<h1 align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/logo-dark.svg">
-    <img src="assets/brand/logo-light.svg" alt="Linux of AI" width="360">
-  </picture>
-</h1>
+<h1 align="center">Linux of AI</h1>
 
 <p align="center">
   <strong>English</strong> ·
