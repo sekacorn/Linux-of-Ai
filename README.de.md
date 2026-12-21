@@ -13,7 +13,8 @@
   <a href="README.es.md">Español</a> ·
   <a href="README.pt-BR.md">Português (Brasil)</a> ·
   <a href="README.fr.md">Français</a> ·
-  <strong>Deutsch</strong>
+  <strong>Deutsch</strong> ·
+  <a href="README.ar.md">العربية</a>
 </p>
 
 <p align="center">
