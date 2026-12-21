@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 371 80" width="278.25" height="60" role="img" aria-labelledby="t">
+  <title id="t">Linux of AI</title>
+  <g transform="translate(0 8)">
+  <defs>
+    <linearGradient id="frame-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B6FE0"/>
+      <stop offset="1" stop-color="#6E9BF5"/>
+    </linearGradient>
+  </defs>
+  <!-- The boundary a vendor draws around a system, left open on one side. -->
+  <path d="M54 40 V44 A10 10 0 0 1 44 54 H20 A10 10 0 0 1 10 44 V20 A10 10 0 0 1 20 10 H44 A10 10 0 0 1 54 20 V24"
+        fill="none" stroke="url(#frame-light)" stroke-width="5" stroke-linecap="round"/>
+  <!-- What you define in your own repository, and the edge that leaves through the opening. -->
+  <g stroke="#4F7EEA" stroke-width="3" stroke-linecap="round">
+    <line x1="23" y1="23" x2="23" y2="41"/>
+    <line x1="23" y1="23" x2="36" y2="32"/>
+    <line x1="23" y1="41" x2="36" y2="32"/>
+    <line x1="36" y1="32" x2="55" y2="32"/>
+  </g>
+  <g fill="#4F7EEA">
+    <circle cx="23" cy="23" r="4.5"/>
+    <circle cx="23" cy="41" r="4.5"/>
+    <circle cx="36" cy="32" r="4.5"/>
+  </g>
+  <circle cx="57" cy="32" r="5.5" fill="#22C55E"/>
+  </g>
+  <g transform="translate(84 12)">
+    <path d="M3.0 10 V50 H24.0 M34.0 24 V50 M46.0 22 V50 M46.0 34 A12 12 0 0 1 70.0 34 V50 M80.0 22 V38 A12 12 0 0 0 104.0 38 V22 M104.0 22 V50 M114.0 22 L136.0 50 M136.0 22 L114.0 50" fill="none" stroke="#0F172A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="34.0" cy="12.5" r="3.6" fill="#0F172A"/>
+    <path d="M161.0 36 A14 14 0 1 0 189.0 36 A14 14 0 1 0 161.0 36 M204.0 50 V21 A9 9 0 0 1 213.0 12 H217.0 M198.0 25 H214.0" fill="none" stroke="#64748B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M239.0 50 L255.0 10 L271.0 50 M245.5 36 H264.5 M281.0 10 V50" fill="none" stroke="#3B6FE0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

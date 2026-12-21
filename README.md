@@ -1,4 +1,20 @@
-# Linux of AI
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/logo-dark.svg">
+    <img src="assets/brand/logo-light.svg" alt="Linux of AI" width="360">
+  </picture>
+</h1>
+
+<p align="center">
+  <strong>English</strong> ·
+  <a href="README.zh-CN.md">简体中文</a> ·
+  <a href="README.ja.md">日本語</a> ·
+  <a href="README.ko.md">한국어</a> ·
+  <a href="README.es.md">Español</a> ·
+  <a href="README.pt-BR.md">Português (Brasil)</a> ·
+  <a href="README.fr.md">Français</a> ·
+  <a href="README.de.md">Deutsch</a>
+</p>
 
 <p align="center">
   <strong>Free, open, portable AI infrastructure for everyone.</strong>
@@ -18,6 +34,11 @@
   <a href="#principles">Principles</a> •
   <a href="#get-started">Get Started</a>
 </p>
+
+> **Independent project.** Linux of AI is an independent open-source project. It is
+> **not affiliated with, endorsed by, or sponsored by the Linux Foundation**. "Linux of
+> AI" is a descriptive name for an open, portable AI infrastructure ecosystem. It is
+> not an operating system and not a kernel.
 
 ## Overview
 
